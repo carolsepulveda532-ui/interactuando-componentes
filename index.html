@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div id="app">
+
+    <header>
+      <h1>📋 Task Manager</h1>
+      <p class="subtitulo">Organiza tu día</p>
+    </header>
+
+    <!-- Contador vivo -->
+    <div id="contador">
+      <span id="completadas">0</span> de <span id="total">0</span> tareas completadas
+    </div>
+
+    <!-- Formulario de nueva tarea -->
+    <section id="formulario">
+      <h2>Nueva tarea</h2>
+
+      <div class="campo-grupo">
+        <input type="text" id="input-tarea" placeholder="¿Qué tienes que hacer?">
+      </div>
+
+      <div class="campo-grupo">
+        <select id="select-categoria">
+          <option value="">— Elige una categoría —</option>
+          <option value=" Trabajo"> Trabajo</option>
+          <option value=" Estudio"> Estudio</option>
+          <option value=" Personal"> Personal</option>
+          <option value=" Urgente"> Urgente</option>
+          <option value="otra">Otra...</option>
+        </select>
+      </div>
+
+      <!-- Campo "Otra categoría" oculto por defecto -->
+      <div class="campo-grupo" id="campo-otra" style="display:none">
+        <input type="text" id="input-otra" placeholder="Escribe tu categoría...">
+      </div>
+
+      <div id="error-mensaje" class="error"></div>
+
+      <button id="btn-agregar">+ Agregar tarea</button>
+    </section>
+
+    <!-- Lista de tareas -->
+    <section id="seccion-lista">
+      <div id="cabecera-lista">
+        <h2>Lista de tareas</h2>
+        <button id="btn-limpiar">🗑 Limpiar completadas</button>
+      </div>
+      <ul id="lista-tareas"></ul>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
